@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e6">
+  <meta name="description" content="KET 英式拼写练习：每天自选数量练单词，拼错的词自动进入错词本，随时复习，进度保存在本机。">
+  <title>KET Word · 英式拼写练习</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <div>
+          <p class="brand-name">KET Word</p>
+          <p class="brand-sub">英式拼写练习</p>
+        </div>
+      </div>
+      <nav class="tabs" aria-label="主导航">
+        <button type="button" class="tab active" data-action="tab" data-tab="daily">今日练习</button>
+        <button type="button" class="tab" data-action="tab" data-tab="errors">错词本<span id="error-badge" class="badge" hidden></span></button>
+        <button type="button" class="tab" data-action="tab" data-tab="library">单词本</button>
+      </nav>
+    </header>
+
+    <p id="storage-warning" class="banner" role="alert" hidden>
+      当前浏览器无法保存进度，完成本页后记录会丢失。请关闭无痕模式或检查隐私设置后刷新页面。
+    </p>
+
+    <main id="view" class="view"></main>
+
+    <footer class="footer">
+      <span>KET · A2 Key</span>
+      <span><b id="word-count">1718</b> 个常用词 · 进度仅保存在本机</span>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">需要启用 JavaScript 才能使用拼写练习。</div>
+  </noscript>
+
+  <script src="engine.js"></script>
+  <script src="data/food.js"></script>
+  <script src="data/people.js"></script>
+  <script src="data/school-work.js"></script>
+  <script src="data/places.js"></script>
+  <script src="data/time-weather.js"></script>
+  <script src="data/hobbies.js"></script>
+  <script src="data/verbs.js"></script>
+  <script src="data/adjectives.js"></script>
+  <script src="data/a2-key.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
